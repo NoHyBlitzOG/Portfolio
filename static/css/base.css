@@ -1,0 +1,110 @@
+.content {
+    margin: 5em auto;
+    width: 80vw;
+    min-height: 10vh;
+    background: rgba(24, 22, 22, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.banner {
+  position: relative;
+  width: 80vw;
+  height: 100vh;
+  overflow: hidden;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* Banner image */
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 10%;
+  position: absolute;
+  transition: opacity 0.8s ease-in-out;
+  opacity: 1;
+  z-index: 0;
+}
+
+/* Translucent overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+/* Full-height side buttons */
+.nav-btn {
+  position: absolute;
+  top: 0;
+  width: 8%;
+  height: 100%;
+  border: none;
+  background: rgba(0, 0, 0, 0.2);
+  color: white;
+  font-size: 2.5rem;
+  cursor: pointer;
+  z-index: 3;
+  opacity: 0;
+  transition: opacity 0.3s, background 0.3s;
+}
+
+/* Show buttons only on hover */
+.banner:hover .nav-btn {
+  opacity: 1;
+}
+
+/* Hover highlight */
+.nav-btn:hover {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Button placement */
+.nav-btn.left {
+  left: 0;
+}
+
+.nav-btn.right {
+  right: 0;
+}
+
+/* Center message on hover */
+.hover-message {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: Verdana;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+  z-index: 2;
+}
+
+/* Fade message in on hover */
+.banner:hover .hover-message {
+  opacity: 1;
+}
+
+ p {
+    padding: 1.5em;
+    font-size: 2em;
+    font-family: 'Calibri';
+    color: whitesmoke;
+ }

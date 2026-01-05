@@ -1,0 +1,74 @@
+{% extends 'template.html' %}
+
+{% block head %}
+<link rel="stylesheet" href="static/css/base.css">
+<title>Home</title>
+{% endblock %}
+{% block body %}
+<div class="banner"> 
+  <div class="overlay"></div>
+
+  <img id="banner-image" src="static/image/banner1.jpeg" alt="Banner">
+
+  <!-- Center message -->
+  <div class="hover-message">Games that I play</div>
+
+  <!-- Full-height side buttons -->
+  <button class="nav-btn left">&#10094;</button>
+  <button class="nav-btn right">&#10095;</button>
+</div>
+
+<script>
+  const images = [
+    "static/image/banner1.jpeg",
+    "static/image/banner2.jpg",
+    "static/image/banner3.png",
+    "static/image/banner4.webp",
+    "static/image/banner5.jpg",
+    "static/image/banner6.jpg",
+  ];
+
+  let index = 0;
+  const banner = document.getElementById("banner-image");
+  const prevBtn = document.querySelector(".nav-btn.left");
+  const nextBtn = document.querySelector(".nav-btn.right");
+
+  function showImage(newIndex) {
+    banner.style.opacity = 0;
+
+    setTimeout(() => {
+      index = (newIndex + images.length) % images.length;
+      banner.src = images[index];
+      banner.style.opacity = 1;
+    }, 400);
+  }
+
+  function nextImage() {
+    showImage(index + 1);
+  }
+
+  function prevImage() {
+    showImage(index - 1);
+  }
+
+  setInterval(nextImage, 4000);
+
+  nextBtn.addEventListener("click", nextImage);
+  prevBtn.addEventListener("click", prevImage);
+</script>
+
+<div class="content">
+    <p>This is a requirement to be submitted to the program, Data Structure and Algorithms. This will be served as my final output.
+    The resources found within this website are collected from various sources on the internet.
+    The following are the required activities that I have accomplished.
+    </p>
+</div>
+<div class="content">
+    <a href=""><img src="" alt=""></a>
+    <a href=""><img src="" alt=""></a>
+    <a href=""><img src="" alt=""></a>
+    <a href=""><img src="" alt=""></a>
+    <a href=""><img src="" alt=""></a>
+    <a href=""><img src="" alt=""></a>
+</div>
+{% endblock %}

@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    font-family: verdana;
+    color: whitesmoke;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background: rgba(24, 22, 22, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 1.5em 2em;
+    width: 80vw;
+    margin: 1.5em auto;
+    border-radius: 8px;
+    color: white; 
+}
+
+#left-content, #right-content {
+    align-items: center;
+}
+
+#left-content, #right-content {
+    display: flex;
+}
+
+#title, #subtitle {
+    text-align: center;
+}
+
+#title {
+    font-size: 4em;
+}
+
+#subtitle {
+    font-size: 0.6em;
+}
+
+#logo {
+    padding: 0 1em;
+}
+ #profile, #contact {
+    padding: 1.5em 2em;
+    border-radius: 8px;
+ }
+
+ #profile {
+    margin-left: 1.5em;
+ }
+
+ #profile:hover, #contact:hover {
+    color: yellow;
+    background-color: rgba(24, 22, 22, 0.2);
+    cursor: pointer;
+ }

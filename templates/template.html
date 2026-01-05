@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/css/template.css">
+    {% block head %}{% endblock %}
+</head>
+<body>
+    {% include 'navbar.html' %}
+    <video autoplay muted loop id="video-bg">
+        <source src="static\video\bg0.mp4" type="video/mp4">
+    </video>
+    {% block body %}{% endblock %}
+    <footer>
+        <p>&copy; 2025 All resources belong to their respective owners. Used for educational and non-commercial purposes only.</p>
+</body>
+</html>
